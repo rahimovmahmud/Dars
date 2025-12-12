@@ -1,0 +1,59 @@
+body.contenir {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #e3f2fd;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.voleybol {
+  font-weight: 700;
+  color: #0d47a1;
+}
+
+.voley4 {
+  font-size: 36px;
+  text-transform: uppercase;
+}
+
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.box1,
+.box2,
+.box3,
+.box4 {
+  background: #ffffff;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 14px;
+  transition: 0.3s;
+  border-left: 6px solid #0d47a1;
+}
+
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover {
+  transform: translateY(-5px);
+}
+
+.voley1,
+.voley2,
+.voley3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.soz {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+}
